@@ -1,0 +1,29 @@
+-> pandas data analysis
+->nominal,ordinal,discrete,continuous
+->info,describe,head,tail functions
+->finding null values in dataset using isnull()
+->finding unique values using unique()
+->seaborn--> histplot(),countplot(),boxplot() on 2 columns of a dataset
+->storytelling in dataanalysis
+
+dec-2
+data analysis steps:
+1.Problem Definition: Clearly state what problem you want to solve or what question you want to answer using data.
+
+2.Data Collection: Gather relevant data from reliable sources such as files, databases, surveys, or APIs.
+
+3.Data Understanding: Examine the dataset to understand variables, data types, structure, and basic statistics.
+
+4.Data Cleaning: Remove errors, missing values, duplicates, and inconsistencies to improve data quality.
+
+5.Exploratory Data Analysis (EDA): Analyze data visually and statistically to identify patterns and relationships.
+
+6.Feature Engineering: Create, transform, and select important features to improve model performance.
+
+7.Data Modeling: Apply suitable statistical or machine learning models to make predictions or extract insights.
+
+8.Model Evaluation: Measure model accuracy and reliability using appropriate evaluation metrics.
+
+9.Interpretation of Results: Explain what the results mean in relation to the original problem.
+
+10.Conclusion and Reporting: Summarize findings and present insights clearly for decision-making.
